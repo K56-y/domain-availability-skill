@@ -1,0 +1,35 @@
+# Domain availability for AI agents
+
+Give your agent a public brand name. Preview 12 domain candidates for free, then check the full list for **0.05 USDC on Base** with an existing x402 wallet. The report includes standard registration and renewal prices from Cloudflare Registrar at the time of the check.
+
+[Try a free preview](https://mcp-domain-intel.qdtns53.workers.dev/company?via=docs) · [Read the skill](skills/domain-availability/SKILL.md) · [Inspect the listing on x402scan](https://www.x402scan.com/server/b038084a-e523-413f-87c6-ed5d8e7c8fdd)
+
+## Try this task
+
+> Preview domain names for North Pine. Show me the spelling and all 12 candidates. Check the x402 quote without paying. Ask before spending up to 0.05 USDC total. After approval, rank available names by the cost of registration plus one renewal. Show the timestamp. Do not buy a domain.
+
+## Add the skill
+
+Review the [instructions](skills/domain-availability/SKILL.md) first. This repository contains Markdown only. It does not install a wallet or handle keys.
+
+```sh
+npx skills add K56-y/domain-availability-skill --skill domain-availability
+```
+
+Use an existing x402 v2 client such as [Coinbase Wallet MCP](https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp). For an MCP client connected to [Domain Intel](https://mcp-domain-intel.qdtns53.workers.dev/agents), the tools are `suggest_company_domains` and `check_company_domains`. Both take `{"company":"North Pine"}`.
+
+## Inspect the service without paying
+
+```sh
+curl -fsS 'https://mcp-domain-intel.qdtns53.workers.dev/api/company/ideas?company=North%20Pine&via=github'
+curl -i 'https://mcp-domain-intel.qdtns53.workers.dev/api/company/availability?company=North%20Pine&via=github'
+```
+
+The first response lists ten extensions and two .com variants. The second returns HTTP 402 and a payment challenge. Plain curl sends no payment. Use public names only because URLs may be logged.
+
+## What a paid check covers
+
+- One completed report costs 0.05 USDC even if no names are available. The operator of this repository provides the paid service.
+- Read `items[].status` and compare `pricing.firstYear` and `pricing.renewal` within each currency. Premium, restricted and unsupported names are separate from standard availability.
+- Missing DNS records do not establish availability. Results reflect [Cloudflare Registrar](https://developers.cloudflare.com/api/registrar/registrations/methods/check/) eligibility at check time. Recheck before buying. No reservation, trademark review or registration is included.
+- If a payment response is interrupted, check the receipt before any retry. Never provide a private key or recovery phrase.
