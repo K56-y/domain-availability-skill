@@ -2,7 +2,11 @@
 
 Give your agent a public brand name. Preview 12 domain candidates for free, then check the full list for **0.05 USDC on Base** with an existing x402 wallet. The report includes standard registration and renewal prices from Cloudflare Registrar at the time of the check.
 
-[Try a free preview](https://mcp-domain-intel.qdtns53.workers.dev/company?via=docs) · [Read the skill](skills/domain-availability/SKILL.md) · [Inspect the listing on x402scan](https://www.x402scan.com/server/b038084a-e523-413f-87c6-ed5d8e7c8fdd)
+[Try a free preview](https://mcp-domain-intel.qdtns53.workers.dev/company?via=skill-readme) · [Read the skill](skills/domain-availability/SKILL.md) · [Inspect the listing on x402scan](https://www.x402scan.com/server/b038084a-e523-413f-87c6-ed5d8e7c8fdd)
+
+## Compare renewal costs before buying
+
+[Open the free three-year calculator](https://mcp-domain-intel.qdtns53.workers.dev/company?via=skill-readme#costs). A $2 first year with $24 renewals costs $50 over three years. A $14 flat annual price costs $42. These are examples. Enter two quotes in the same currency to compare them locally. No account, wallet or payment is needed.
 
 ## Try this task
 

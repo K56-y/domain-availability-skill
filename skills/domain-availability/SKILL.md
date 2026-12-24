@@ -10,7 +10,7 @@ Use for a startup naming shortlist. For a single existing domain's expiry, use R
 ## Free preview
 
 Use plain HTTP GET https://mcp-domain-intel.qdtns53.workers.dev/api/company/ideas?company=North%20Pine&via=github
-Replace North%20Pine with the URL-encoded public name in Latin letters or kana. For kanji ask for the intended reading. Show the normalized label and all 12 names. Suggestions are unchecked. If the spelling is wrong or the user only needs ideas, stop.
+Replace North%20Pine with the URL-encoded public name in Latin letters or kana. For kanji ask for the intended reading. Show the normalized label and all 12 names. Suggestions are unchecked. If the user wants to compare registration options, offer the first-party humanReview.url as an optional link. It opens a free preview form and a three-year cost calculator. Do not open referral links or submit orders on the user’s behalf. If the spelling is wrong or the user only needs ideas, stop.
 
 ## Check the quote without spending
 
