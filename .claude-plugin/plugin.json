@@ -1,0 +1,9 @@
+{
+  "name": "startup-domains",
+  "version": "1.0.0",
+  "description": "Generate 12 domain ideas for a public name and check one .com free. Optional bulk checks via x402.",
+  "author": {
+    "name": "K56-y"
+  },
+  "repository": "https://github.com/K56-y/domain-availability-skill"
+}

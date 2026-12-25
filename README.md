@@ -4,6 +4,18 @@ Give your agent a public brand name. Preview 12 domain candidates for free, then
 
 [Try a free preview](https://mcp-domain-intel.qdtns53.workers.dev/company?via=skill-readme) · [Read the skill](skills/domain-availability/SKILL.md) · [Inspect the listing on x402scan](https://www.x402scan.com/server/b038084a-e523-413f-87c6-ed5d8e7c8fdd)
 
+## Install in Claude Code
+
+Add the [K56-y community marketplace](https://github.com/K56-y/agent-research-tools) once, then install only the plugin you want.
+
+```text
+/plugin marketplace add K56-y/agent-research-tools
+/plugin install startup-domains@k56-research
+```
+
+Start a new session and try `/startup-domains:domain-availability Suggest names for North Pine, free preview only`. No wallet or API key is bundled. No hooks or background jobs run on installation. Only use public names, URLs or tickers for hosted lookups. Paid reports require a separate wallet and explicit approval. Some linked pages contain disclosed affiliate links.
+
+
 ## Checking just one .com?
 
 [Check .com availability and renewal pricing for free](https://mcp-domain-intel.qdtns53.workers.dev/com?via=skill-readme). This rate-limited browser form is for people. It queries Cloudflare Registrar and shows a timestamp and a three-year estimate for standard registrations. No wallet needed. A result does not reserve the name. If it is taken, follow the alternatives link to compare 12 ideas.

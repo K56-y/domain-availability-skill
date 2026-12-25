@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: domain-availability
 description: Find available startup domains from a public company or brand name. Preview 12 candidates free, then optionally check registration and renewal prices for 0.05 USDC total on Base via x402.
 ---
