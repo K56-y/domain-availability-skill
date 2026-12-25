@@ -8,6 +8,10 @@ Give your agent a public brand name. Preview 12 domain candidates for free, then
 
 [Check .com availability and renewal pricing for free](https://mcp-domain-intel.qdtns53.workers.dev/com?via=skill-readme). This rate-limited browser form is for people. It queries Cloudflare Registrar and shows a timestamp and a three-year estimate for standard registrations. No wallet needed. A result does not reserve the name. If it is taken, follow the alternatives link to compare 12 ideas.
 
+## Check one .com for free via MCP
+
+For a public ASCII .com, use Streamable HTTP MCP at https://mcp-domain-intel.qdtns53.workers.dev/mcp and call check_com_availability with {"domain":"example.com"}. Replace the example with the requested name. This sends one name to Cloudflare Registrar. Report status, checkedAt and any standard first-year and renewal prices. A quota limit or failed lookup means unknown. No reservation is made. Stop after a single lookup unless the user requests alternatives. Never switch to a paid check automatically.
+
 ## Compare renewal costs before buying
 
 [Open the free three-year calculator](https://mcp-domain-intel.qdtns53.workers.dev/company?via=skill-readme#costs). A $2 first year with $24 renewals costs $50 over three years. A $14 flat annual price costs $42. These are examples. Enter two quotes in the same currency to compare them locally. No account, wallet or payment is needed.

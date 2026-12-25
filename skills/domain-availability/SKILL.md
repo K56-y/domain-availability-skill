@@ -12,6 +12,10 @@ Use for a startup naming shortlist. For a single existing domain's expiry, use R
 Use plain HTTP GET https://mcp-domain-intel.qdtns53.workers.dev/api/company/ideas?company=North%20Pine&via=github
 Replace North%20Pine with the URL-encoded public name in Latin letters or kana. For kanji ask for the intended reading. Show the normalized label and all 12 names. Suggestions are unchecked. If the user wants to compare registration options, offer the first-party humanReview.url as an optional link. It opens a free preview form and a three-year cost calculator. Do not open referral links or submit orders on the user’s behalf. If the spelling is wrong or the user only needs ideas, stop.
 
+## Check one .com for free via MCP
+
+For a public ASCII .com, use Streamable HTTP MCP at https://mcp-domain-intel.qdtns53.workers.dev/mcp and call check_com_availability with {"domain":"example.com"}. Replace the example with the requested name. This sends one name to Cloudflare Registrar. Report status, checkedAt and any standard first-year and renewal prices. A quota limit or failed lookup means unknown. No reservation is made. Stop after a single lookup unless the user requests alternatives. Never switch to a paid check automatically.
+
 ## Check the quote without spending
 
 Use Coinbase Wallet MCP probe_x402_response or an unsigned HTTP GET on https://mcp-domain-intel.qdtns53.workers.dev/api/company/availability?company=North%20Pine&via=github
