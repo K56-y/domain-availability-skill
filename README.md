@@ -4,6 +4,12 @@ Give your agent a public brand name. Preview 12 domain candidates for free, then
 
 [Try a free preview](https://mcp-domain-intel.qdtns53.workers.dev/company?via=skill-readme) · [Read the skill](skills/domain-availability/SKILL.md) · [Inspect the listing on x402scan](https://www.x402scan.com/server/b038084a-e523-413f-87c6-ed5d8e7c8fdd)
 
+## Use in Claude without a terminal
+
+[Download the domain-availability ZIP](https://github.com/K56-y/domain-availability-skill/releases/download/skills-v1.0.0/domain-availability.zip) · [Review files and checksums](https://github.com/K56-y/domain-availability-skill/releases/tag/skills-v1.0.0) · [Free examples](https://x402-hub.qdtns53.workers.dev/en/research-tools/?via=github#domain-availability)
+
+Use [Upload a skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude) if enabled in your workspace. Select one skill ZIP, still compressed. Skip the automatic source archives. Hosted lookups need network access.
+
 ## Install in Claude Code
 
 Add the [K56-y community marketplace](https://github.com/K56-y/agent-research-tools) once, then install only the plugin you want.
