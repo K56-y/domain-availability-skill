@@ -12,7 +12,9 @@ Start with a public brand name. Get 12 ideas for free, check one `.com` for free
 | Verify one public ASCII .com | `check_com_availability` · `{"domain":"example.com"}` | Free, subject to a shared quota. One live registrar check with standard prices when available. |
 | Compare the whole list | `check_company_domains` · `{"company":"North Pine"}` | 0.05 USDC for one completed report, even if all 12 are unavailable. Requires approval and an x402 wallet. |
 
-Connect your MCP client to `https://mcp-domain-intel.qdtns53.workers.dev/mcp` using Streamable HTTP or [check one .com in the browser](https://mcp-domain-intel.qdtns53.workers.dev/com?via=skill-readme). A quota error or failed lookup leaves availability unknown. Stop there unless the user asks for alternatives. Never switch to a paid check automatically.
+Connect your MCP client to `https://mcp-domain-intel.qdtns53.workers.dev/mcp` using Streamable HTTP or [check one .com in the browser](https://mcp-domain-intel.qdtns53.workers.dev/com?via=skill-readme).
+
+If a free lookup fails or hits the shared limit, the name's status remains unknown. Show `retryAfterSeconds` when present and let the user decide whether to retry. The estimate does not reserve a place. Never retry automatically or switch to a paid check on a quota error.
 
 ## Try this task
 
@@ -21,7 +23,7 @@ Connect your MCP client to `https://mcp-domain-intel.qdtns53.workers.dev/mcp` us
 ## Choose a name before registering
 
 1. **Check the spelling.** North Pine becomes `northpine`. The preview uses ten extensions plus `getnorthpine.com` and `trynorthpine.com`. If one .com is all you need, use the free check.
-2. **Compare matching terms.** Three years ≈ first year + two renewals at today's rate. A `$2` first year with `$24` renewals totals `$50`. A flat `$14` a year totals `$42`. These are illustrative prices. [Compare two quotes locally for free](https://mcp-domain-intel.qdtns53.workers.dev/company?via=skill-readme#costs).
+2. **Compare matching terms.** Three years ≈ first year + two renewals at today's rate. A `$2` first year with `$24` renewals totals `$50`. A flat `$14` a year totals `$42`. These are illustrative prices. [Compare two quotes and annual extras locally for free](https://mcp-domain-intel.qdtns53.workers.dev/renewal-cost/?via=skill-readme).
 3. **Weigh spelling against cost.** In a paid report, use `shortlist[].threeYearEstimate` within each currency. Compare the lowest estimate with the first `exactLabel: true` option in that currency, if available. An exact match keeps the normalized brand before the dot. If .com is essential, compare only the available .com entries.
 4. **Recheck at the registrar.** The optional `humanReview.url` pre-fills the free brand form. It carries no paid results and places no order. Confirm availability, renewal price, taxes and add-ons with the seller before registering yourself. Some links are labeled ads and may earn us a commission.
 
